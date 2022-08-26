@@ -1,11 +1,13 @@
+# Turbine Wiki
+
 Welcome to the TurbineFullStack wiki!
 
 Turbine is going to be a clone of Steam.
 
 This Steam clone is going to have the following functionality:
 
-1. ## hosting on heroku
-2. ## New Account Creation, login, and demo login
+1. ## Hosting on Heroku
+2. ## New Account Creation, Login, and Demo Login
 	- Users will be able to create an account and sign in. 
 	- Users will be able to log in to a dummy account to view the website as if signed in without creating an account. 
 	- Users will not be able to post games or reviews without an account. 
@@ -17,13 +19,12 @@ This Steam clone is going to have the following functionality:
 		- This hopefully will be separated by recent reviews, and all time. 
 5. ## User Account customization
 	- Users should be able to set a profile photo, and a description. 
-	- 
 6. ## Posting games. 
 	- lastly users should be able to post their own games for the website (after approval) to be sold to other users. 
-7. ## Readme
+7. ## Production Readme
 
 
-Tables 
+## Tables 
 
 - Table for users
 
