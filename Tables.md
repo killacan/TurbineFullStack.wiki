@@ -30,7 +30,7 @@
 | `Updated_at`  	| Date   	| not null                           	|
 
 - index on `game_name`
-- index on `uploader_id`
+- `uploader_id` references `users`
 - `has_many owners`
 - `has_many tags`
 
@@ -44,7 +44,7 @@
 | `created_at`  	| Date   	| not null              	|
 | `Updated_at`  	| Date   	| not null              	|
 
-- index on `reviewer_id`
+- `reviewer_id` references `users`
 - `belongs_to user`
 
 - Table for Cart Items
@@ -57,8 +57,8 @@
 | `created_at` 	| Date     	| not null              	|
 | `Updated_at` 	| Date     	| not null              	|
 
-- index on `user_id`
-- index on `game_id`
+- `user_id` references `users`
+- `game_id` references `games`
 - `has_many users`
 - `has_many games`
 
@@ -72,8 +72,8 @@
 | `created_at` 	| Date     	| not null              	|
 | `Updated_at` 	| Date     	| not null              	|
 
-- index on `tag_id`
-- index on `game_id`
+- `tag_id` references `tags`
+- `game_id` references `games`
 - `belongs_to game`
 - `belongs_to tag`
 
@@ -98,7 +98,7 @@
 | `created_at` 	| Date     	| not null              	|
 | `Updated_at` 	| Date     	| not null              	|
 
-- Index on `user_id`
-- index on `game_id`
+- `user_id` references `users`
+- `game_id` references `games`
 - `belongs_to user`
 - `belongs_to game`
