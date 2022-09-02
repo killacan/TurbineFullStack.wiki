@@ -13,16 +13,26 @@
 | `created_at`      	| Date   	| not null                           	|
 | `Updated_at`      	| Date   	| not null                           	|
 
-- Table for Games
+- index on `username, unique: true`
+- index on `email, unique: true`
+- index on `session_token, unique: true`
+- `has_many games`
+- `has_many reviews`
 
+- Table for Games
 
 | `Games`            | DataType | Validations            |
 |---------------	|--------	|-----------------------	|
 | `id`          	| Bigint 	| not null, primary key 	|
-| `game name`   	| String 	| not null, uniqueness true, indexed 	|
+| `game_name`   	| String 	| not null, uniqueness true, indexed 	|
 | `uploader_id` 	| Bigint 	| not null                           	|
 | `created_at`  	| Date   	| not null                           	|
 | `Updated_at`  	| Date   	| not null                           	|
+
+- index on `game_name`
+- index on `uploader_id`
+- `has_many owners`
+- `has_many tags`
 
 - Table for Reviews
 
@@ -34,6 +44,8 @@
 | `created_at`  	| Date   	| not null              	|
 | `Updated_at`  	| Date   	| not null              	|
 
+- index on `reviewer_id`
+- `belongs_to user`
 
 - Table for Cart Items
 
@@ -45,3 +57,48 @@
 | `created_at` 	| Date     	| not null              	|
 | `Updated_at` 	| Date     	| not null              	|
 
+- index on `user_id`
+- index on `game_id`
+- `has_many users`
+- `has_many games`
+
+- Table for Game_Tags
+
+| `Game_Tags`  	| DataType 	| Validations           	|
+|--------------	|----------	|-----------------------	|
+| `id`         	| Bigint   	| not null, primary key 	|
+| `tag_id`     	| Bigint   	| not null, indexed     	|
+| `game_id`    	| Bigint   	| not null, indexed     	|
+| `created_at` 	| Date     	| not null              	|
+| `Updated_at` 	| Date     	| not null              	|
+
+- index on `tag_id`
+- index on `game_id`
+- `belongs_to game`
+- `belongs_to tag`
+
+- Table for Tags
+
+| `Tags`       	| DataType 	| Validations           	|
+|--------------	|----------	|-----------------------	|
+| `id`         	| Bigint   	| not null, primary key 	|
+| `tag`        	| string   	| not null,             	|
+| `created_at` 	| Date     	| not null              	|
+| `Updated_at` 	| Date     	| not null              	|
+
+- `has_many games`
+
+- Tables for User_Games
+
+| `User_Games` 	| DataType 	| Validations           	|
+|--------------	|----------	|-----------------------	|
+| `id`         	| Bigint   	| not null, primary key 	|
+| `user_id`    	| Bigint   	| not null, indexed     	|
+| `game_id`    	| Bigint   	| not null, indexed     	|
+| `created_at` 	| Date     	| not null              	|
+| `Updated_at` 	| Date     	| not null              	|
+
+- Index on `user_id`
+- index on `game_id`
+- `belongs_to user`
+- `belongs_to game`
