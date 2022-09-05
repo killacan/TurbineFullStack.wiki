@@ -1,5 +1,5 @@
 # Sample State
-
+```javascript
 {
   entities: {
     games: {
@@ -54,3 +54,5 @@
   },
   session: { currentUserId: 25 }
 }
+```
+
