@@ -1,9 +1,8 @@
 ## Tables 
 
-- Table for users
+## `users`
 
-
-| `users`            | DataType | Validations            |
+| column name        | data type | details            |
 |---------------	|--------	|-----------------------	|
 | `id`          	| Bigint 	| not null, primary key 	|
 | `username`        	| String 	| not null, uniqueness true, indexed 	|
@@ -19,9 +18,9 @@
 - `has_many games`
 - `has_many reviews`
 
-- Table for Games
+## `games`
 
-| `games`            | DataType | Validations            |
+| column name    | data_type | validations            |
 |---------------	|--------	|-----------------------	|
 | `id`          	| Bigint 	| not null, primary key 	|
 | `game_name`   	| String 	| not null, uniqueness true, indexed 	|
@@ -34,9 +33,9 @@
 - `has_many owners`
 - `has_many tags`
 
-- Table for Reviews
+## `reviews`
 
-| `reviews`            | DataType | Validations            |
+| column name    | data_type | validations            |
 |---------------	|--------	|-----------------------	|
 | `id`          	| Bigint 	| not null, primary key 	|
 | `body`        	| String 	| not null              	|
@@ -47,9 +46,9 @@
 - `reviewer_id` references `users`
 - `belongs_to user`
 
-- Table for Cart Items
+## `cart_items`
 
-| `cart_items`  	| DataType 	| Validations           	|
+| column name  	| data_type | validations            |
 |--------------	|----------	|-----------------------	|
 | `id`         	| Bigint   	| not null, primary key 	|
 | `user_id`    	| Bigint   	| not null, indexed     	|
@@ -62,9 +61,9 @@
 - `has_many users`
 - `has_many games`
 
-- Table for Game_Tags
+## `game_tags`
 
-| `game_tags`  	| DataType 	| Validations           	|
+| column name  	| data_type | validations            |
 |--------------	|----------	|-----------------------	|
 | `id`         	| Bigint   	| not null, primary key 	|
 | `tag_id`     	| Bigint   	| not null, indexed     	|
@@ -77,9 +76,9 @@
 - `belongs_to game`
 - `belongs_to tag`
 
-- Table for Tags
+## `tags`
 
-| `tags`       	| DataType 	| Validations           	|
+| column name 	| data_type | validations            |
 |--------------	|----------	|-----------------------	|
 | `id`         	| Bigint   	| not null, primary key 	|
 | `tag`        	| string   	| not null,             	|
@@ -88,9 +87,9 @@
 
 - `has_many games`
 
-- Tables for User_Games
+## `user_games`
 
-| `user_games` 	| DataType 	| Validations           	|
+| column name 	| data_type | validations            |
 |--------------	|----------	|-----------------------	|
 | `id`         	| Bigint   	| not null, primary key 	|
 | `user_id`    	| Bigint   	| not null, indexed     	|
