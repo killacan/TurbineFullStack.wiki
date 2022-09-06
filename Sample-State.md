@@ -6,17 +6,17 @@
       1: {
         id: 1,
         game_name: "Happy fun Times",
-        uploader_id: 11,
+        uploaderId: 11,
       },
       2: {
         id: 2,
         body: "Mill sim 3",
-        authorId: 25,
+        uploaderId: 25,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        body: "Llama Madness",
+        uploaderId: 11,
       }
     },
     users: {
@@ -43,16 +43,26 @@
 		  userId: 23,
 		  gameId: 4
 	  }
-  }
-  ui: {
-    loading: true/false,
-    modal: true/false
+  }, 
+  gameTags: {
+	  6: {
+		  tagId: 6,
+		  gameId: 3
+	  }
   },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    reviewForm: ["Review can't be blank"],
+  tags: {
+	  6: {
+		  id: 6
+		  tag: 'Horror'
+	  }
+  },
+  userGames: {
+	  37: {
+		  id: 37,
+		  userId: 20
+		  gameId: 3
+	  }
   },
   session: { currentUserId: 25 }
 }
 ```
-
