@@ -12,4 +12,5 @@
 	- reviews page. 
 - /about
 	- download page/info about steam
-- 
+- /games/:gameId
+	- show page for individual games
