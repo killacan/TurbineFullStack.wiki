@@ -3,7 +3,7 @@
 - Table for users
 
 
-| `Users`            | DataType | Validations            |
+| `users`            | DataType | Validations            |
 |---------------	|--------	|-----------------------	|
 | `id`          	| Bigint 	| not null, primary key 	|
 | `username`        	| String 	| not null, uniqueness true, indexed 	|
@@ -21,7 +21,7 @@
 
 - Table for Games
 
-| `Games`            | DataType | Validations            |
+| `games`            | DataType | Validations            |
 |---------------	|--------	|-----------------------	|
 | `id`          	| Bigint 	| not null, primary key 	|
 | `game_name`   	| String 	| not null, uniqueness true, indexed 	|
@@ -36,7 +36,7 @@
 
 - Table for Reviews
 
-| `Reviews`            | DataType | Validations            |
+| `reviews`            | DataType | Validations            |
 |---------------	|--------	|-----------------------	|
 | `id`          	| Bigint 	| not null, primary key 	|
 | `body`        	| String 	| not null              	|
@@ -49,7 +49,7 @@
 
 - Table for Cart Items
 
-| `CartItems`  	| DataType 	| Validations           	|
+| `cart_items`  	| DataType 	| Validations           	|
 |--------------	|----------	|-----------------------	|
 | `id`         	| Bigint   	| not null, primary key 	|
 | `user_id`    	| Bigint   	| not null, indexed     	|
@@ -64,7 +64,7 @@
 
 - Table for Game_Tags
 
-| `Game_Tags`  	| DataType 	| Validations           	|
+| `game_tags`  	| DataType 	| Validations           	|
 |--------------	|----------	|-----------------------	|
 | `id`         	| Bigint   	| not null, primary key 	|
 | `tag_id`     	| Bigint   	| not null, indexed     	|
@@ -79,7 +79,7 @@
 
 - Table for Tags
 
-| `Tags`       	| DataType 	| Validations           	|
+| `tags`       	| DataType 	| Validations           	|
 |--------------	|----------	|-----------------------	|
 | `id`         	| Bigint   	| not null, primary key 	|
 | `tag`        	| string   	| not null,             	|
@@ -90,7 +90,7 @@
 
 - Tables for User_Games
 
-| `User_Games` 	| DataType 	| Validations           	|
+| `user_games` 	| DataType 	| Validations           	|
 |--------------	|----------	|-----------------------	|
 | `id`         	| Bigint   	| not null, primary key 	|
 | `user_id`    	| Bigint   	| not null, indexed     	|
