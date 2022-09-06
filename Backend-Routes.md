@@ -3,31 +3,23 @@
 ```ruby
 
 namespace :api, defaults: { format: :json } do
-	resources :users, only: [:create, :destory, :show, :edit] do
-		resources :games, only: [:create, :destroy, :show, :edit]
-		resources :reviews, only: [:create, :destory, :show, :edit]
-	end
+	resources :users, only: [:create, :destory, :show, :update]
 	resources :games, only: [:show, :index]
-	resources :reviews, only: [:show]
+	resources :reviews, only: [:create, :destory, :update]
 	resource :session, only: [:create, :destroy, :show]
-	
 end
 
 ```
 
 - Users
 	- create, user creation
-	- destory, user deletion
+	- destroy, user deletion
 	- show, user show page/profile page
 	- edit, where you can edit info about a user. 
-	- Users/Games
-		- be able to show all a users games
-	- Users/Reviews
-		- be able to show all the users reviews/specific user reviews
 - Games
 	- games/:gameId
-		- shows a game
-	- games
+		- shows a game, and gets its reviews
+	- games index
 		- shows all games
 - reviews
-	- show a specific review. 
+	- user is able to create, destory, and update reviews that they have authored.
