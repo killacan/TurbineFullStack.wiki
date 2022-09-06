@@ -36,31 +36,31 @@
            gameId: 7,
            body: "This game is great, highly reccomended"
         }
-    }
-  },
-  cart: {
-	  3: {
-		  userId: 23,
-		  gameId: 4
-	  }
-  }, 
-  gameTags: {
-	  6: {
-		  tagId: 6,
-		  gameId: 3
-	  }
-  },
-  tags: {
-	  6: {
-		  id: 6
-		  tag: 'Horror'
-	  }
-  },
-  userGames: {
-	  37: {
-		  id: 37,
-		  userId: 20
-		  gameId: 3
+    },
+	  cart: {
+		  3: {
+			  userId: 23,
+			  gameId: 4
+		  }
+	  }, 
+	  gameTags: {
+		  6: {
+			  tagId: 6,
+			  gameId: 3
+		  }
+	  },
+	  tags: {
+		  6: {
+			  id: 6,
+			  tag: 'Horror'
+		  }
+	  },
+	  userGames: {
+		  37: {
+			  id: 37,
+			  userId: 20,
+			  gameId: 3
+		  }
 	  }
   },
   session: { currentUserId: 25 }
